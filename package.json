@@ -9,8 +9,8 @@
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node app.js",
-    "dev": "nodemon app.js"
+    "start": "node init && node app.js",
+    "dev": "node init && nodemon app.js"
   },
   "keywords": [],
   "author": "Olakunle Boye",
@@ -23,7 +23,7 @@
     "ngrok": "^4.3.0"
   },
   "devDependencies": {
-    "mocha": "^9.2.0",
+    "mocha": "^9.2.2",
     "nodemon": "^2.0.15"
   }
 }
